@@ -1,5 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /thank-you.html
-
-Sitemap: https://www.jyinstant.com/sitemap.xml
